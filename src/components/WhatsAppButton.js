@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 
 const WhatsAppButton = () => {
-  const phoneNumber = "+919876543210"; // Replace with actual phone number
+  const phoneNumber = "+917985042683"; // Replace with actual phone number
   const message = "Hello, I'm interested in your medical products and services.";
 
   const handleClick = () => {
